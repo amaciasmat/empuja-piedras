@@ -14,6 +14,11 @@ public class Personaje {
         return 0;
     }
 
+    @Override
+    public String toString() {
+        return super.toString();
+    }
+
     public void setFila(int fila) {
     }
 
